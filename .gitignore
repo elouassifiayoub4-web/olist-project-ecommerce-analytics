@@ -1,0 +1,7 @@
+# Données sources (trop volumineuses, à télécharger sur Kaggle)
+data/
+*.csv
+
+# Fichiers temporaires
+~$*
+*.tmp
